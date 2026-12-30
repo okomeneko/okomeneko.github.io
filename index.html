@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="たぬき店主が営む、ほっこりおにぎり屋さん「たぬこめ」。">
+  <title>たぬこめ｜ほっこりおにぎり屋さん</title>
+  <style>
+    :root {
+      --ink: #40372f;
+      --muted: #85776a;
+      --paper: #fffdf8;
+      --cream: #f5efe4;
+      --accent: #a76d45;
+      --line: #e9e0d3;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+      line-height: 1.8;
+    }
+    header {
+      width: min(1080px, calc(100% - 40px));
+      margin: auto;
+      min-height: 82px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .logo {
+      color: var(--ink);
+      text-decoration: none;
+      font-family: Georgia, "Yu Mincho", serif;
+      font-size: 30px;
+      font-weight: 700;
+      letter-spacing: .08em;
+    }
+    nav { display: flex; gap: clamp(14px, 3vw, 34px); flex-wrap: wrap; }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 13px;
+      letter-spacing: .08em;
+    }
+    nav a:hover, footer a:hover { color: var(--accent); }
+    .hero {
+      width: min(1080px, calc(100% - 40px));
+      margin: 18px auto 0;
+    }
+    .hero img {
+      display: block;
+      width: 100%;
+      max-height: 650px;
+      object-fit: cover;
+      object-position: center 48%;
+      border-radius: 5px;
+    }
+    .intro {
+      text-align: center;
+      padding: 48px 20px 58px;
+    }
+    .eyebrow {
+      color: var(--accent);
+      font-size: 11px;
+      letter-spacing: .22em;
+      margin: 0 0 8px;
+    }
+    h1 {
+      margin: 0;
+      font-family: Georgia, "Yu Mincho", serif;
+      font-size: clamp(27px, 5vw, 40px);
+      letter-spacing: .12em;
+    }
+    .intro p:last-child {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 12px 0 0;
+    }
+    main {
+      width: min(900px, calc(100% - 40px));
+      margin: 0 auto 80px;
+    }
+    .section-heading { text-align: center; margin: 0 0 28px; }
+    .section-heading h2 {
+      font-family: Georgia, "Yu Mincho", serif;
+      font-size: 22px;
+      font-weight: 600;
+      letter-spacing: .1em;
+      margin: 0;
+    }
+    .section-heading span {
+      color: var(--muted);
+      font-size: 11px;
+      letter-spacing: .16em;
+    }
+    .contents {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .content-card {
+      display: block;
+      min-height: 150px;
+      padding: 26px;
+      color: inherit;
+      background: var(--cream);
+      border: 1px solid var(--line);
+      text-decoration: none;
+      transition: transform .2s ease, background .2s ease;
+    }
+    .content-card:hover { transform: translateY(-3px); background: #f1e8da; }
+    .content-card small { color: var(--accent); letter-spacing: .12em; }
+    .content-card h3 { margin: 8px 0 4px; font-size: 18px; font-weight: 600; }
+    .content-card p { margin: 0; color: var(--muted); font-size: 13px; }
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 24px 20px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    .footer-inner {
+      width: min(1080px, 100%);
+      margin: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    footer a { color: var(--ink); text-decoration: none; }
+    @media (max-width: 600px) {
+      header { min-height: 72px; align-items: flex-start; padding: 15px 0; flex-direction: column; gap: 8px; }
+      .logo { font-size: 27px; }
+      nav { gap: 18px; }
+      .hero { width: 100%; margin-top: 4px; }
+      .hero img { border-radius: 0; max-height: 520px; }
+      .intro { padding: 36px 18px 44px; }
+      .contents { grid-template-columns: 1fr; gap: 12px; }
+      .content-card { min-height: 125px; }
+      .footer-inner { align-items: flex-end; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="logo" href="#top">たぬこめ</a>
+    <nav aria-label="メインメニュー">
+      <a href="#onigiri">おにぎり</a>
+      <a href="#about">お店について</a>
+      <a href="#news">お知らせ</a>
+      <a href="#gallery">ギャラリー</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="top" aria-label="たぬこめのお店">
+    <img src="images/tanukome-main.png" alt="笑顔のたぬき店主がおにぎりを手に持つ、あたたかなおにぎり屋さん">
+  </section>
+
+  <section class="intro">
+    <p class="eyebrow">WELCOME TO TANUKOME</p>
+    <h1>たぬこめ</h1>
+    <p>たぬき店主がにぎる、ほかほかおにぎりのお店。</p>
+  </section>
+
+  <main>
+    <div class="section-heading">
+      <h2>CONTENTS</h2>
+      <span>たぬこめのこと</span>
+    </div>
+    <section class="contents" aria-label="コンテンツ">
+      <a class="content-card" id="onigiri" href="#onigiri">
+        <small>01 / MENU</small>
+        <h3>おにぎり</h3>
+        <p>今日のおすすめを紹介します。</p>
+      </a>
+      <a class="content-card" id="about" href="#about">
+        <small>02 / ABOUT</small>
+        <h3>お店について</h3>
+        <p>たぬこめと店主のご紹介。</p>
+      </a>
+      <a class="content-card" id="news" href="#news">
+        <small>03 / NEWS</small>
+        <h3>お知らせ</h3>
+        <p>新メニューや日々のできごと。</p>
+      </a>
+      <a class="content-card" id="gallery" href="#gallery">
+        <small>04 / GALLERY</small>
+        <h3>ギャラリー</h3>
+        <p>たぬこめの小さなアルバム。</p>
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span>© 2026 たぬこめ</span>
+      <!-- GitHubのURLを設定してください -->
+      <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub / Contact</a>
+    </div>
+  </footer>
+</body>
+</html>
